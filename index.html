@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Connexion - Portail</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main class="auth-wrapper">
+      <section class="brand-panel" aria-label="Présentation de la marque">
+        <div class="brand-panel__content">
+          <p class="brand-panel__eyebrow">Bienvenue</p>
+          <h1>Gérez vos projets avec sérénité</h1>
+          <p>
+            Centralisez les tâches, collaborez en équipe et suivez la progression
+            en temps réel grâce à notre plateforme.
+          </p>
+        </div>
+        <div class="brand-panel__footer">
+          <p>Besoin d'aide&nbsp;? Écrivez-nous à support@example.com</p>
+        </div>
+      </section>
+      <section class="auth-panel" aria-label="Formulaire de connexion">
+        <div class="auth-panel__content">
+          <h2>Connexion</h2>
+          <p>Heureux de vous revoir&nbsp;! Entrez vos identifiants pour continuer.</p>
+          <form class="auth-form">
+            <label for="email">Adresse e-mail</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="nom@entreprise.com"
+              required
+            />
+
+            <label for="password">Mot de passe</label>
+            <div class="password-field">
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="••••••••"
+                required
+              />
+              <button type="button" class="show-password" aria-label="Afficher le mot de passe">
+                👁️
+              </button>
+            </div>
+
+            <div class="form-row">
+              <label class="checkbox">
+                <input type="checkbox" name="remember" />
+                <span>Se souvenir de moi</span>
+              </label>
+              <a href="#" class="link">Mot de passe oublié&nbsp;?</a>
+            </div>
+
+            <button type="submit" class="primary-btn">Se connecter</button>
+          </form>
+
+          <p class="signup">
+            Nouveau sur la plateforme&nbsp;?
+            <a href="#" class="link">Créer un compte</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      // Affiche ou masque le mot de passe.
+      const toggle = document.querySelector('.show-password');
+      const passwordInput = document.getElementById('password');
+      toggle.addEventListener('click', () => {
+        const isPassword = passwordInput.type === 'password';
+        passwordInput.type = isPassword ? 'text' : 'password';
+        toggle.setAttribute(
+          'aria-label',
+          isPassword ? 'Masquer le mot de passe' : 'Afficher le mot de passe'
+        );
+      });
+    </script>
+  </body>
+</html>
