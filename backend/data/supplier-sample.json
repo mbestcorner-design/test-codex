@@ -1,0 +1,22 @@
+[
+  {
+    "sku": "SUP-001",
+    "name": "Smartphone Alpha",
+    "buyPrice": 350,
+    "vat": 0.2,
+    "stock": 25,
+    "description": "Un smartphone performant pour le quotidien",
+    "brand": "Alphacorp",
+    "category": "smartphones"
+  },
+  {
+    "sku": "SUP-002",
+    "name": "Casque Audio Pro",
+    "buyPrice": 80,
+    "vat": 0.2,
+    "stock": 50,
+    "description": "Casque circum-aural avec réduction de bruit",
+    "brand": "SoundMax",
+    "category": "accessoires"
+  }
+]
